@@ -50,3 +50,14 @@ The code contains all the following elements as required.
 * Print
 * While loops
 * If/Else statements
+
+## Dividing into a few Sections
+
+Abc def ghijk lmnop.
+
+***
+Qrstuv wxy and z.
+
+***
+
+Alif ba ta that gym ha kho.
