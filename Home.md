@@ -9,5 +9,6 @@ These conditions have managed to be fulfilled by the uploaded code. The code has
 
 The programme starts by showing
 ``` Guess the music genre!
-What genre of music am I thinking of?```
+What genre of music am I thinking of?
+```
 and asks the user to type in any genre that they think the programme is thinking about.
