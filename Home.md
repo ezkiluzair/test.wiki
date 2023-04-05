@@ -106,4 +106,5 @@ Line 39 marks the end of the function `main`.
 There are multiple ways this code can be improved in.
 1. Provide more than one clue.
 2. Make it so that after a certain number of times the user guesses wrong, the programme will just give out the answer and terminate, instead of waiting indefinitely.
-3. Using `variable.split(" ")`, make it such that as long as the user's answer has the word, the programme will accept it as the right answer, e.g., the genre is "Rock", but as long as the user answers "it's either rock or metal", or "is it rock?" or anything like that, it will be accepted as the right answer.
+3. Using `variable.split(" ")`, make it such that as long as the user's answer has the word, the programme will accept it as the right answer
+   - e.g., the genre is "Rock", but as long as the user answers "it's either rock or metal", or "is it rock?" or anything like that, it will be accepted as the right answer.
