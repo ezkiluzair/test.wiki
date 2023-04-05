@@ -53,11 +53,11 @@ The code contains all the following elements as required.
 
 ## Dividing Into a Few Sections
 
-The program starts with a comment `!/usr/...` whose explanation goes beyond the scope of this project. It has something to do with execution via command but only viable via operating systems such as MacOS and Linux but not Windows.
+The program starts with a comment `!/usr/...` whose explanation goes beyond the scope of this project. It has something to do with execution via command but is only viable in operating systems such as MacOS and Linux but not Windows.
 
 ***
 
-The line `import random` is to **import** a module called **random** within which has some useful functions to be used later.
+The line `import random` is to **import** a module called **random** within which has some useful functions that will be used later.
 
 ***
 
@@ -65,4 +65,18 @@ In line 5, a function is defined and named `main`. The function is described by 
 
 ***
 
-Music genres are listed in line 10 and assigned into a variable named `genres`. Below it, clues corresponding to each genre are listed and assigned into the variable `clues`.
+Music genres are listed in line 10 and assigned into a variable named `genres`. Below it, clues corresponding to each genre are listed **in the same order** and assigned into the variable `clues`.
+
+***
+
+To let the computer choose only **one** genre, and thus automatically know which clue corresponds to that specific genre, variable `s` is added, where `s` is the length of the list `genres` minus 1. In this case, the list `genres` contains 7 items, so `s` is equal to 6. Next, another variable `x` is added which has an integer value randomly chosen by the computer (using `random.randint`) within the range of 0 to `s` (which is 6). From this integer, **one** specific genre can be chosen and thus its clue. If `x` is 0, `genres[x]` pulls out the first item in `genres`, if `x` is 1, the second item, and so on and so forth. Another function `lower()` on line 16 simply forces the string (of the one specific item from the list) to become lowercase. This is useful to allow the user's input to be not case-sensitive. So here, the variable `genre` is one specific genre and `clue` is, should be clear by now, its clue.
+
+***
+
+Two more variables are added.
+* `user_guess`: its name is self-explanatory. It is set to be a string (`= "nothing"`), which by right could be any string but *has* to be a string in order for the function `lower()` to work later in line 22.
+* `token`: It is an integer and the idea is to find a method that can give the user a few chances of answering without being given any clue.
+
+***
+
+### While loop
