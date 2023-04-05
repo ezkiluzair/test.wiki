@@ -17,4 +17,23 @@ and asks the user to type in any genre that they think the programme is thinking
 Congratulations you got it right! The genre is Classical.
 ```
 
-But, if the user gave a wrong answer, the programme will show the following.
+But, if the user types in rock for example (which is incorrect), the programme will show the following.
+```
+Sorry, rock is wrong. Please try again.
+What genre of music am I thinking of?
+```
+
+When the user guesses wrong for the third time, a clue will be given as shown below.
+```
+You have guessed three times and the answer is not <user's answer>. Here's a clue: Orchestra. Try again.
+What genre of music am I thinking of?
+```
+
+If somehow the user continues to guess incorrectly, the program will show
+```
+Can't believe you still guessed wrong.
+```
+indefinitely, until the user manages to give the correct answer.
+
+## Diving into The Code
+
