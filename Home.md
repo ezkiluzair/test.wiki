@@ -51,13 +51,18 @@ The code contains all the following elements as required.
 * While loops
 * If/Else statements
 
-## Dividing into a few Sections
+## Dividing Into a Few Sections
 
-Abc def ghijk lmnop.
-
-***
-Qrstuv wxy and z.
+The program starts with a comment `!/usr/...` whose explanation goes beyond the scope of this project. It has something to do with execution via command but only viable via operating systems such as MacOS and Linux but not Windows.
 
 ***
 
-Alif ba ta that gym ha kho.
+The line `import random` is to **import** a module called **random** within which has some useful functions to be used later.
+
+***
+
+In line 5, a function is defined and named `main`. The function is described by line 6 and the first thing it does is from line 7, `print("Guess the music genre")`.
+
+***
+
+Music genres are listed in line 10 and assigned into a variable named `genres`. Below it, clues corresponding to each genre are listed and assigned into the variable `clues`.
