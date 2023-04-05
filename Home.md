@@ -12,4 +12,9 @@ The programme starts by showing
 Guess the music genre!
 What genre of music am I thinking of?
 ```
-and asks the user to type in any genre that they think the programme is thinking about.
+and asks the user to type in any genre that they think the programme is thinking of. Let's say the answer is Classical. If the user answers correctly, the programme will show the following.
+```
+Congratulations you got it right! The genre is Classical.
+```
+
+But, if the user gave a wrong answer, the programme will show the following.
