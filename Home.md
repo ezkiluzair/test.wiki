@@ -93,7 +93,7 @@ Lines 26 - 28 should be pretty obvious. If the user guesses the correct answer (
 
 If the user guesses incorrectly on the first try, another question is asked: Is the token more than zero? On the first try, the token is reduced from 3 to 2. On the second try, the token is further reduced 1. In both of these cases, the answer the question is yes (TRUE) and hence, line 31 will be executed, and no clue is given.
 
-On the third try, the token has been reduced to 0, that is the condition on line 30 is no longer met, and thus, the next condition is examined: Is the token more than or equal to zero? The answer is yes and line 34 will be executed. Clue is given this time (...`answer is not {}. Here's a clue: {}`...`".format(user_guess, clue)`).
+On the third try, the token has been reduced to 0, that is the condition on line 30 is no longer met, and thus, the next condition is examined: Is the token more than or equal to zero? The answer is yes and line 34 will be executed. Clue is given this time: (...`answer is not {}. Here's a clue: {}`...`".format(user_guess, clue)`).
 
 If the user still guesses incorrectly since the first `if` statement, the token has been reduced to negative and thus all three `if` statements are no longer met. By that, line 37 will be executed. This will happen *as long as* the user gave incorrect guesses.
 
